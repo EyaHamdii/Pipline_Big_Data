@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "alarm_id": "ALM-001",
+      "timestamp": "2024-01-15T08:12:00Z",
+      "node": "OTN-NODE-02",
+      "severity": "CRITICAL",
+      "alarm_type": "LOS",
+      "description": "Loss of Signal on Port-2/2",
+      "service_affected": "SVC-BACKBONE-01"
+    },
+    {
+      "alarm_id": "ALM-002",
+      "timestamp": "2024-01-15T08:17:00Z",
+      "node": "OTN-NODE-01",
+      "severity": "WARNING",
+      "alarm_type": "BER_THRESHOLD",
+      "description": "BER exceeded threshold on Port-1/2",
+      "service_affected": "SVC-CLIENT-07"
+    },
+    {
+      "alarm_id": "ALM-003",
+      "timestamp": "2024-01-15T08:25:00Z",
+      "node": "OTN-NODE-04",
+      "severity": "MINOR",
+      "alarm_type": "POWER_DEGRADATION",
+      "description": "Optical power below nominal on Port-4/1",
+      "service_affected": "SVC-CLIENT-12"
+    }
+  ]
+}
